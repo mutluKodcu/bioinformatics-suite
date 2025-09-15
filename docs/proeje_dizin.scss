@@ -1,0 +1,70 @@
+bioinformatics-suite/
+├─ README.md
+├─ LICENSE
+├─ .gitignore
+├─ docs/
+│  └─ ...
+├─ infra/
+│  └─ ...
+├─ modules/
+│  ├─ dna-sequence-analyzer/
+│  ├─ dna-analyzer-java/
+│  ├─ gc-visualizer-java/
+│  ├─ motif-finder-java/
+│  ├─ orf-finder-java/
+│  ├─ protein-analyzer-web/
+│  ├─ protein-aligner-java/
+│  ├─ protein-analyzer-history/
+│  └─ vcf-analyzer-java/
+├─ backend/
+│  ├─ pom.xml
+│  ├─ Dockerfile
+│  └─ src/
+│     ├─ main/
+│     │  ├─ java/com/bioinformatics/suite/
+│     │  │  ├─ BioinformaticsSuiteApplication.java
+│     │  │  ├─ domain/
+│     │  │  │  ├─ User.java
+│     │  │  │  ├─ Analysis.java
+│     │  │  │  ├─ Sequence.java
+│     │  │  │  └─ BlastResult.java
+│     │  │  ├─ repositories/
+│     │  │  │  ├─ UserRepository.java
+│     │  │  │  ├─ AnalysisRepository.java
+│     │  │  │  └─ SequenceRepository.java
+│     │  │  ├─ services/
+│     │  │  │  ├─ UserService.java
+│     │  │  │  └─ AnalysisService.java
+│     │  │  ├─ controllers/
+│     │  │  │  ├─ AuthController.java
+│     │  │  │  └─ AnalysisController.java
+│     │  │  ├─ security/
+│     │  │  │  ├─ WebSecurityConfig.java
+│     │  │  │  ├─ JwtUtil.java
+│     │  │  │  ├─ JwtFilter.java
+│     │  │  │  └─ CustomUserDetailsService.java
+│     │  │  └─ kafka/
+│     │  │     ├─ KafkaConfig.java
+│     │  │     ├─ SequenceProducer.java
+│     │  │     └─ SequenceConsumer.java
+│     └─ resources/
+│        ├─ application.yml
+│        └─ logback-spring.xml
+├─ frontend/
+│  ├─ package.json
+│  ├─ vite.config.js
+│  └─ src/
+│     ├─ index.jsx
+│     ├─ App.jsx
+│     ├─ components/
+│     ├─ pages/
+│     └─ styles/
+│        ├─ _variables.scss
+│        ├─ _mixins.scss
+│        ├─ _layout.scss
+│        ├─ _components.scss
+│        └─ main.scss
+├─ javafx-visualizer/
+├─ python-visualizer-service/
+├─ docker-compose.yml
+└─ scripts/

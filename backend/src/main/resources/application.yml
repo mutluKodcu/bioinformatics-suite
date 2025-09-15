@@ -1,0 +1,15 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/biosuite
+    username: biosuite
+    password: secret
+  jpa:
+    hibernate:
+      ddl-auto: update
+kafka:
+  bootstrap-servers: kafka:9092
+jwt:
+  secret: very-secret-key
+  expiration-ms: 3600000
